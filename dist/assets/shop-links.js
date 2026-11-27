@@ -1,4 +1,5 @@
 const SHOPS = [
+  [['tsum.ru'], 'ЦУМ', 'tsum.jpg'],
   [['ozon.ru','ozon.com'], 'Ozon', 'ozon.ico'],
   [['wildberries.ru','wb.ru'], 'Wildberries', 'wildberries.ico'],
   [['market.yandex.ru','market.yandex.com','yandex.market'], 'Яндекс Маркет', 'yandex-market.png'],
