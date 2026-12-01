@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "projectId": "wishlist-b3953",
-  "capturedAt": "2026-11-27T16:48:43.350Z",
+  "capturedAt": "2026-12-01T22:05:06.879Z",
   "giftGuidance": {
     "things": "Шампунь, гель для душа, бомбочки, пена и соль для ванны, свечи и диффузоры, посуда и приборы, чай, цветы, полотенца, маски на основе глины и тканевые маски.",
     "brands": "Mixit, Aravia, Vois, Natura Siberica, Planeta Organica, Likato, Semily, kottur, HELDI.\nSokolov, SUNLIGHT, Kari",
@@ -197,8 +197,8 @@
       "reservationRequired": true,
       "reservedBy": null,
       "status": "available",
-      "title": "Духи с Randewoo",
-      "firestoreUpdateTime": "2026-11-22T09:01:59.497275Z"
+      "title": "Пробники духов с Randewoo",
+      "firestoreUpdateTime": "2026-11-30T10:06:16.994792Z"
     },
     {
       "id": "maag-tote",
@@ -400,17 +400,6 @@
       "firestoreUpdateTime": "2026-11-14T12:13:10.858711Z"
     },
     {
-      "id": "rashguard",
-      "category": "Sport",
-      "createdAt": "2026-09-13T00:00:43Z",
-      "description": "Белый или чёрный.",
-      "desireLevel": 1,
-      "price": null,
-      "status": "available",
-      "title": "Рашгард с коротким рукавом",
-      "firestoreUpdateTime": "2026-09-18T13:57:29.158957Z"
-    },
-    {
       "id": "zuegg-fig",
       "category": "Food",
       "createdAt": "2026-09-13T00:00:44Z",
@@ -486,14 +475,14 @@
       "id": "premium-chocolate",
       "category": "Food",
       "createdAt": "2026-09-13T00:00:51Z",
-      "description": "Такой найдёте, буду в восторге https://fix-price.com/catalog/produkty-i-napitki/p-1900418-shokolad-molochnyy-s-proteinom-semenami-chia-i-lna-port-ucheron-70-g",
-      "desireLevel": 3,
+      "description": "",
+      "desireLevel": 2,
       "price": null,
       "reason": "",
       "reservationRequired": true,
       "status": "available",
       "title": "Шоколад или конфеты BUCHERON / Lindt",
-      "firestoreUpdateTime": "2026-11-18T17:10:55.776399Z"
+      "firestoreUpdateTime": "2026-11-30T12:39:19.941779Z"
     },
     {
       "id": "merci-coffee",
@@ -702,7 +691,7 @@
       "id": "MG78PR4ArKCXelB5WZe5",
       "category": "Needs",
       "createdAt": "2026-11-10T04:40:57.490Z",
-      "description": "Размер M. С их сайта бесплатно доставляют в ПВЗ Я.Маркета и 5post\nОдни из:\n1. https://ozon.ru/t/5qzy0g3 чёрные (модал)\n2. https://ozon.ru/t/GIN02hn белые (модал)\n3. https://henderson.ru/product/uw2-1354-dbrown/ коричневые (модал)\n4. https://henderson.ru/product/uw2-1264-dnavy/ синие (модал)\nС шёлком:\n5. https://henderson.ru/product/uw2-1173-black/ чёрные (модал, шёлк)\n6. https://henderson.ru/product/uw2-1209-navy/ синие (модал, шёлк)\n8. https://henderson.ru/product/uw2-1285-lbeige/ бежевые (модал, шёлк)",
+      "description": "Размер M. С их сайта бесплатно доставляют в ПВЗ Я.Маркета и 5post\nОдни из:\n1. https://ozon.ru/t/5qzy0g3 чёрные (модал)\n2. https://ozon.ru/t/GIN02hn белые (модал) ❤️\n3. https://henderson.ru/product/uw2-1354-dbrown/ коричневые (модал)\n4. https://henderson.ru/product/uw2-1264-dnavy/ синие (модал)\nС шёлком:\n5. https://henderson.ru/product/uw2-1173-black/ чёрные (модал, шёлк) ❤️\n6. https://henderson.ru/product/uw2-1209-navy/ синие (модал, шёлк)\n7. https://henderson.ru/product/uw2-1285-lbeige/ бежевые (модал, шёлк)",
       "desireLevel": 5,
       "price": 1500,
       "reason": "Комфорт начинается с мелочей. Особенно с тех, которые никто не видит",
@@ -710,7 +699,7 @@
       "reservedBy": null,
       "status": "available",
       "title": "Боксеры Henderson",
-      "firestoreUpdateTime": "2026-11-20T16:33:39.594739Z"
+      "firestoreUpdateTime": "2026-11-28T07:12:06.700840Z"
     },
     {
       "id": "mbiHiOE24uNeMwMFDHGe",
@@ -759,14 +748,42 @@
       "category": "Just Pleasure",
       "createdAt": "2026-11-22T15:30:58.608Z",
       "description": "https://www.tsum.ru/product/5459471-khlopkovye-boksery-versace-chernyi-id10679289",
-      "desireLevel": 3,
+      "desireLevel": 2,
       "price": 9990,
       "reason": "",
       "reservationRequired": true,
       "reservedBy": null,
       "status": "available",
       "title": "Боксеры Versace",
-      "firestoreUpdateTime": "2026-11-22T15:30:58.646272Z"
+      "firestoreUpdateTime": "2026-11-28T07:58:08.884560Z"
+    },
+    {
+      "id": "IQ0bRpwkq0FWR3S36STZ",
+      "category": "Just Pleasure",
+      "createdAt": "2026-11-28T16:10:03.737Z",
+      "description": "10-15 мл\nhttps://rivegauche.ru/product/marko-buffini-black-collection-saba-eau-de-parfum-10\nhttps://randewoo.ru/product/mirko-buffini-firenze-saba?coupon_code=REF-LVXSFYN5\nhttps://allureparfum.ru/katalog/zhenskaya-parfyumeriya/mirko-buffini-firenze/mirko-buffini-saba.html",
+      "desireLevel": 4,
+      "price": 4500,
+      "reason": "",
+      "reservationRequired": true,
+      "reservedBy": null,
+      "status": "available",
+      "title": "Духи Mirko Buffini Firenze Saba",
+      "firestoreUpdateTime": "2026-11-28T16:10:03.818471Z"
+    },
+    {
+      "id": "cejfl9qSc3SjfW94QOiA",
+      "category": "Just Pleasure",
+      "createdAt": "2026-11-28T16:15:27.722Z",
+      "description": "8-50 мл\nhttps://goldapple.ru/19000121030-fat-electrician-semi-modern-vetiver\nhttps://www.lamoda.ru/p/rtlacd355101/beauty_accs-etatlibredorange-parfyumernaya-voda\nhttps://randewoo.ru/product/etat-libre-d-orange-fat-electrician?preferred=34109&coupon_code=REF-LVXSFYN5\nhttps://rivegauche.ru/product/etat-libre-dorange-fat-electrician-semi-modern-vetiver-eau-de-parfum-50",
+      "desireLevel": 3,
+      "price": 11000,
+      "reason": "",
+      "reservationRequired": true,
+      "reservedBy": null,
+      "status": "available",
+      "title": "Духи ELDO Fat Electrician",
+      "firestoreUpdateTime": "2026-11-28T16:15:27.801213Z"
     }
   ]
 }
