@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "projectId": "wishlist-b3953",
-  "capturedAt": "2026-12-01T22:05:06.879Z",
+  "capturedAt": "2026-12-15T23:57:13.153Z",
   "giftGuidance": {
     "things": "Шампунь, гель для душа, бомбочки, пена и соль для ванны, свечи и диффузоры, посуда и приборы, чай, цветы, полотенца, маски на основе глины и тканевые маски.",
     "brands": "Mixit, Aravia, Vois, Natura Siberica, Planeta Organica, Likato, Semily, kottur, HELDI.\nSokolov, SUNLIGHT, Kari",
@@ -18,9 +18,10 @@
       "price": 300,
       "reason": "",
       "reservationRequired": true,
+      "reservedBy": null,
       "status": "available",
       "title": "Гель Tiswell NANO «Пломба»",
-      "firestoreUpdateTime": "2026-11-08T11:27:25.029418Z"
+      "firestoreUpdateTime": "2026-12-03T11:47:21.260785Z"
     },
     {
       "id": "globalwhite-spray",
@@ -94,8 +95,8 @@
       "reason": "",
       "reservationRequired": true,
       "status": "available",
-      "title": "Крем или сыворотка с ниацинамидом",
-      "firestoreUpdateTime": "2026-11-15T13:06:03.233268Z"
+      "title": "Сыворотка с ниацинамидом",
+      "firestoreUpdateTime": "2026-12-09T17:00:32.469939Z"
     },
     {
       "id": "retinol-one-percent",
@@ -152,14 +153,14 @@
       "category": "Sport",
       "createdAt": "2026-09-13T00:00:15Z",
       "description": "Вкус не важен, какой дешевле выбирайте\nhttps://ozon.ru/t/D4ozTS2\nhttps://ozon.ru/t/hillq3x\nhttps://www.wildberries.ru/catalog/279293283/detail.aspx\nhttps://market.yandex.ru/cc/B4fNQ4",
-      "desireLevel": 4,
+      "desireLevel": 2,
       "price": 990,
       "reason": "Мышцы просят поддержки. Я просто передаю их пожелание",
       "reservationRequired": true,
       "reservedBy": null,
       "status": "available",
       "title": "EAA Bombbar",
-      "firestoreUpdateTime": "2026-11-15T16:41:32.293631Z"
+      "firestoreUpdateTime": "2026-12-04T15:54:39.086024Z"
     },
     {
       "id": "creatine",
@@ -190,7 +191,7 @@
       "id": "randewoo-perfume",
       "category": "Just Pleasure",
       "createdAt": "2026-09-13T00:00:19Z",
-      "description": "Только 1,5 или 8-15 мл\nНа WB есть их официальный магазин и они продают 1,5 мл дешевле, чем на сайте https://www.wildberries.ru/seller/randewoo\n\nОсобо интересные:\nTrussardi Hidden Corner Of Fontana Dei Baci https://randewoo.ru/product/hidden-corner-of-fontana-dei-baci?coupon_code=REF-LVXSFYN5\nVilhelm Parfumerie Purple Fig https://randewoo.ru/product/vilhelm-parfumerie-purple-fig?coupon_code=REF-LVXSFYN5\nAkro Ink https://randewoo.ru/product/ink?preferred=421802&coupon_code=REF-LVXSFYN5\nXerjoff Zefiro https://randewoo.ru/product/xerjoff-xj-1861-zefiro?preferred=66846&coupon_code=REF-LVXSFYN5\nThe House of Oud Dates Delight https://randewoo.ru/product/the-house-of-oud-dates-delight?coupon_code=REF-LVXSFYN5\nBDK Creme De Cuir https://randewoo.ru/product/parfums-bdk-paris-creme-de-cuir?coupon_code=REF-LVXSFYN5\nMax Philip Mandarin https://randewoo.ru/product/mandarin?coupon_code=REF-LVXSFYN5\nNectar Olfactif Supreme Nectar https://randewoo.ru/product/supreme-nectar?coupon_code=REF-LVXSFYN5\nChabaud Maison de Parfum Lait Concentre https://randewoo.ru/product/chabaud-maison-de-parfum-lait-concentre?coupon_code=REF-LVXSFYN5\nRosendo Mateu №5 https://randewoo.ru/product/5-floral-amber-sensual-musk?coupon_code=REF-LVXSFYN5\nMajda Bekkali Mon Nom Est Rouge https://randewoo.ru/product/majda-bekkali-mon-nom-est-rouge?coupon_code=REF-LVXSFYN5\nAfnan Turathi Electric https://randewoo.ru/product/turathi-electric?coupon_code=REF-LVXSFYN5\nLattafa Art Of Universe https://randewoo.ru/product/art-of-universe?coupon_code=REF-LVXSFYN5\nFugazzi NoCologne Extrait De Parfum https://randewoo.ru/product/nocologne-extrait-de-parfum?coupon_code=REF-LVXSFYN5\nAl Haramain Perfumes Amber Oud Aqua Dubai https://randewoo.ru/product/amber-oud-aqua-dubai?coupon_code=REF-LVXSFYN5\nGuerlain Cuir Beluga https://randewoo.ru/product/guerlain-cuir-beluga?coupon_code=REF-LVXSFYN5\nLes Eaux Primordiales Ambre Supermassive https://randewoo.ru/product/ambre-supermassive?coupon_code=REF-LVXSFYN5\n27 87 Perfumes Sonar https://randewoo.ru/product/27-87-perfumes-sonar?coupon_code=REF-LVXSFYN5\nDiptyque Philosykos https://randewoo.ru/product/diptyque-philosykos?preferred=535677&coupon_code=REF-LVXSFYN5",
+      "description": "Только 1,5 или 8-15 мл\nНа WB есть их официальный магазин и они продают 1,5 мл дешевле, чем на сайте https://www.wildberries.ru/seller/randewoo\n\nОсобо интересные:\nTrussardi Hidden Corner Of Fontana Dei Baci https://randewoo.ru/product/hidden-corner-of-fontana-dei-baci?coupon_code=REF-LVXSFYN5\nParfums BDK Paris Gris Charnel Extrait https://randewoo.ru/product/gris-charnel-extrait?preferred=536993&coupon_code=REF-LVXSFYN5\nVilhelm Parfumerie Purple Fig https://randewoo.ru/product/vilhelm-parfumerie-purple-fig?coupon_code=REF-LVXSFYN5\nAkro Ink https://randewoo.ru/product/ink?preferred=421802&coupon_code=REF-LVXSFYN5\nXerjoff Zefiro https://randewoo.ru/product/xerjoff-xj-1861-zefiro?preferred=66846&coupon_code=REF-LVXSFYN5\nThe House of Oud Dates Delight https://randewoo.ru/product/the-house-of-oud-dates-delight?coupon_code=REF-LVXSFYN5\nBDK Creme De Cuir https://randewoo.ru/product/parfums-bdk-paris-creme-de-cuir?coupon_code=REF-LVXSFYN5\nMax Philip Mandarin https://randewoo.ru/product/mandarin?coupon_code=REF-LVXSFYN5\nNectar Olfactif Supreme Nectar https://randewoo.ru/product/supreme-nectar?coupon_code=REF-LVXSFYN5\nChabaud Maison de Parfum Lait Concentre https://randewoo.ru/product/chabaud-maison-de-parfum-lait-concentre?coupon_code=REF-LVXSFYN5\nRosendo Mateu №5 https://randewoo.ru/product/5-floral-amber-sensual-musk?coupon_code=REF-LVXSFYN5\nMajda Bekkali Mon Nom Est Rouge https://randewoo.ru/product/majda-bekkali-mon-nom-est-rouge?coupon_code=REF-LVXSFYN5\nAfnan Turathi Electric https://randewoo.ru/product/turathi-electric?coupon_code=REF-LVXSFYN5\nLattafa Art Of Universe https://randewoo.ru/product/art-of-universe?coupon_code=REF-LVXSFYN5\nFugazzi NoCologne Extrait De Parfum https://randewoo.ru/product/nocologne-extrait-de-parfum?coupon_code=REF-LVXSFYN5\nAl Haramain Perfumes Amber Oud Aqua Dubai https://randewoo.ru/product/amber-oud-aqua-dubai?coupon_code=REF-LVXSFYN5\nGuerlain Cuir Beluga https://randewoo.ru/product/guerlain-cuir-beluga?coupon_code=REF-LVXSFYN5\nLes Eaux Primordiales Ambre Supermassive https://randewoo.ru/product/ambre-supermassive?coupon_code=REF-LVXSFYN5\n27 87 Perfumes Sonar https://randewoo.ru/product/27-87-perfumes-sonar?coupon_code=REF-LVXSFYN5\nDiptyque Philosykos https://randewoo.ru/product/diptyque-philosykos?preferred=535677&coupon_code=REF-LVXSFYN5",
       "desireLevel": 4,
       "price": null,
       "reason": "Хочу пахнуть загадочно: немного влажного асфальта, немного заблудившейся пчелы",
@@ -198,7 +199,7 @@
       "reservedBy": null,
       "status": "available",
       "title": "Пробники духов с Randewoo",
-      "firestoreUpdateTime": "2026-11-30T10:06:16.994792Z"
+      "firestoreUpdateTime": "2026-12-02T17:02:14.514639Z"
     },
     {
       "id": "maag-tote",
@@ -351,14 +352,14 @@
       "id": "vitamins-one",
       "category": "Needs",
       "createdAt": "2026-09-13T00:00:39Z",
-      "description": "Всё не надо, можно один из них:\nВитамин C\nhttps://ozon.ru/t/OyfpFAi\nhttps://ozon.ru/t/RhJtOyj\nhttps://www.wildberries.ru/catalog/529860263/detail.aspx",
+      "description": "",
       "desireLevel": 1,
-      "price": 500,
+      "price": 650,
       "reason": "",
       "reservationRequired": true,
       "status": "available",
-      "title": "D3, Omega 3, витамин C, цинк или B-комплекс",
-      "firestoreUpdateTime": "2026-11-20T16:34:46.651707Z"
+      "title": "Витамины (D3, Omega 3, C, Цинк, B-комплекс)",
+      "firestoreUpdateTime": "2026-12-05T13:35:40.625991Z"
     },
     {
       "id": "supplements-two",
@@ -588,14 +589,14 @@
       "id": "Gs43bKHIrbDq6YUY4r6s",
       "category": "Food",
       "createdAt": "2026-09-15T05:20:41.860Z",
-      "description": "Одну из:\nhttps://www.wildberries.ru/catalog/866011013/detail.aspx\nhttps://www.wildberries.ru/catalog/863856437/detail.aspx\nhttps://www.wildberries.ru/catalog/866185105/detail.aspx\nhttps://www.wildberries.ru/catalog/866094232/detail.aspx\nhttps://ozon.ru/t/dw3RNin\nhttps://ozon.ru/t/2zpJzwm",
+      "description": "Одну из:\nhttps://www.wildberries.ru/catalog/866011013/detail.aspx\nhttps://www.wildberries.ru/catalog/866185105/detail.aspx\nhttps://www.wildberries.ru/catalog/866094232/detail.aspx\nhttps://ozon.ru/t/dw3RNin\nhttps://ozon.ru/t/2zpJzwm",
       "desireLevel": 3,
       "price": 200,
       "reason": "",
       "reservationRequired": true,
       "status": "available",
       "title": "Гранола",
-      "firestoreUpdateTime": "2026-11-15T12:27:38.346815Z"
+      "firestoreUpdateTime": "2026-12-09T13:42:55.673980Z"
     },
     {
       "id": "5QnwxV0tEICbKcRdl9WO",
@@ -784,6 +785,34 @@
       "status": "available",
       "title": "Духи ELDO Fat Electrician",
       "firestoreUpdateTime": "2026-11-28T16:15:27.801213Z"
+    },
+    {
+      "id": "RRdKXCQpDwRtfToju7gw",
+      "category": "Sport",
+      "createdAt": "2026-12-04T16:58:42.430Z",
+      "description": "https://ozon.ru/t/CR97N7g\nhttps://ozon.ru/t/EBYZ5wH",
+      "desireLevel": 4,
+      "price": 300,
+      "reason": "",
+      "reservationRequired": true,
+      "reservedBy": null,
+      "status": "available",
+      "title": "Кистевые лямки",
+      "firestoreUpdateTime": "2026-12-04T16:58:42.497195Z"
+    },
+    {
+      "id": "IqNHAMutsFh3Ib4l0KoX",
+      "category": "Needs",
+      "createdAt": "2026-12-09T16:38:56.501Z",
+      "description": "https://ozon.ru/t/JHL9DuZ 🔥\nhttps://ozon.ru/t/ykdIjpv\nhttps://www.wildberries.ru/catalog/1256933186/detail.aspx\nhttps://www.wildberries.ru/catalog/700105012/detail.aspx",
+      "desireLevel": 2,
+      "price": 1200,
+      "reason": "",
+      "reservationRequired": true,
+      "reservedBy": null,
+      "status": "available",
+      "title": "Воздуходувка",
+      "firestoreUpdateTime": "2026-12-09T16:38:56.560947Z"
     }
   ]
 }
