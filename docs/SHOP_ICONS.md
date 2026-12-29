@@ -1,9 +1,10 @@
 # Значки магазинов
 
-Небольшие значки используются только для узнаваемости ссылок, не как фотографии товаров. Для известных магазинов они находятся в dist/assets/shop-icons/ и не зависят от доступности внешних favicon при просмотре. Проверено 7 ноября 2026.
+Добавьте домен без www, подпись и при наличии имя файла в SHOPS в [shop-links.js](../dist/assets/shop-links.js). Совпадение распространяется на поддомены. Сохраните проверенное изображение в [shop-icons](../dist/assets/shop-icons), укажите источник ниже и обновите [версии импортов](DEPLOYMENT.md). Проверьте исходный адрес ссылки, подпись и загрузку значка при раскрытии.
 
 | Ресурс | Источник |
 |---|---|
+| tsum.jpg | https://www.tsum.ru/static/media/96.be40cdf0.jpg |
 | goldapple.png | https://goldapple.ru/_static-files/favicons/favicon-32x32.png — официальный HTML магазина указывает этот файл |
 | maag.png | https://maag-fashion.com/local/templates/main/favicon-32x32.png — официальный HTML магазина указывает этот файл |
 | yandex-market.png | https://avatars.mds.yandex.net/get-marketcms/475644/img-0ec60a9f-2803-4ab0-8408-ed0dd2cbec79.png/favicon_32x32 — официальный HTML market.yandex.ru |

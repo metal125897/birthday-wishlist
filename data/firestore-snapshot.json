@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "projectId": "wishlist-b3953",
-  "capturedAt": "2026-12-15T23:57:13.153Z",
+  "capturedAt": "2026-12-29T10:36:58.830Z",
   "giftGuidance": {
     "things": "Шампунь, гель для душа, бомбочки, пена и соль для ванны, свечи и диффузоры, посуда и приборы, чай, цветы, полотенца, маски на основе глины и тканевые маски.",
     "brands": "Mixit, Aravia, Vois, Natura Siberica, Planeta Organica, Likato, Semily, kottur, HELDI.\nSokolov, SUNLIGHT, Kari",
@@ -149,29 +149,17 @@
       "firestoreUpdateTime": "2026-09-18T13:57:29.158957Z"
     },
     {
-      "id": "eaa-bombbar",
-      "category": "Sport",
-      "createdAt": "2026-09-13T00:00:15Z",
-      "description": "Вкус не важен, какой дешевле выбирайте\nhttps://ozon.ru/t/D4ozTS2\nhttps://ozon.ru/t/hillq3x\nhttps://www.wildberries.ru/catalog/279293283/detail.aspx\nhttps://market.yandex.ru/cc/B4fNQ4",
-      "desireLevel": 2,
-      "price": 990,
-      "reason": "Мышцы просят поддержки. Я просто передаю их пожелание",
-      "reservationRequired": true,
-      "reservedBy": null,
-      "status": "available",
-      "title": "EAA Bombbar",
-      "firestoreUpdateTime": "2026-12-04T15:54:39.086024Z"
-    },
-    {
       "id": "creatine",
       "category": "Sport",
       "createdAt": "2026-09-13T00:00:16Z",
       "description": "Вес не менее 900г. \nНе SoulWay!\nВ остальном берите какой дешевле, они одинаковые\nОдин из:\nhttps://ozon.ru/t/hiaXP5C\nhttps://ozon.ru/t/pHdKgZU\nhttps://www.wildberries.ru/catalog/201454297/detail.aspx\nhttps://www.wildberries.ru/catalog/361823106/detail.aspx\nhttps://market.yandex.ru/cc/B79AFD\nhttps://market.yandex.ru/cc/B79Ay4",
-      "desireLevel": 2,
+      "desireLevel": 4,
       "price": 1000,
+      "reason": "",
+      "reservationRequired": true,
       "status": "available",
       "title": "Креатин",
-      "firestoreUpdateTime": "2026-09-23T14:55:09.441807Z"
+      "firestoreUpdateTime": "2026-12-23T18:36:09.128581Z"
     },
     {
       "id": "protein",
@@ -700,7 +688,7 @@
       "reservedBy": null,
       "status": "available",
       "title": "Боксеры Henderson",
-      "firestoreUpdateTime": "2026-11-28T07:12:06.700840Z"
+      "firestoreUpdateTime": "2026-12-19T07:10:51.276974Z"
     },
     {
       "id": "mbiHiOE24uNeMwMFDHGe",

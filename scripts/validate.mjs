@@ -15,6 +15,19 @@ const required = [
 
 for (const path of required) await access(resolve(root, path));
 
+// Keep the handoff map usable when files move.
+const guides = (await readdir(resolve(root, 'docs'))).filter(name => name.endsWith('.md'));
+for (const path of ['README.md', 'AGENTS.md', ...guides.map(name => 'docs/' + name)]) {
+  const file = resolve(root, path);
+  const markdown = await readFile(file, 'utf8');
+  for (const [, target] of markdown.matchAll(/\]\(([^)\s#]+)(?:#[^)]*)?\)/g)) {
+    if (/^[a-z]+:/i.test(target)) continue;
+    await access(resolve(dirname(file), target)).catch(() => {
+      throw new Error(`Битая ссылка в ${path} → ${target}`);
+    });
+  }
+}
+
 if (INITIAL_GIFTS.length !== 57) throw new Error(`Ожидалось 57 подарков, найдено ${INITIAL_GIFTS.length}.`);
 const ids = new Set(INITIAL_GIFTS.map(gift => gift.id));
 if (ids.size !== INITIAL_GIFTS.length) throw new Error('ID стартовых подарков должны быть уникальны.');
